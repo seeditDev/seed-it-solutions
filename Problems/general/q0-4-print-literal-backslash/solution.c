@@ -3,9 +3,9 @@
  * Category: General
  * Difficulty: Medium
  * Platform: SEED-IT Platform (https://seed-it.com)
- * Date Solved: 2026-10-08
+ * Date Solved: 2026-12-02
  * Language: c
- * Test Cases: 30 / 30 Passed (100%)
+ * Test Cases: 1 / 1 Passed (100%)
  */
 
 #include <stdio.h>

@@ -14,9 +14,9 @@ Automated problem solving repository and day-to-day coding tracks powered by [SE
 
 | Date | Problem | Category | Difficulty | Languages | Folder |
 | :--- | :--- | :--- | :---: | :---: | :---: |
+| 2026-12-02 | [Q0.3 - Print Percent Symbols](./Problems/general/q0-3-print-percent-symbols) | General | `Medium` | c | [View](./Problems/general/q0-3-print-percent-symbols) |
 | 2026-12-02 | [Q0.2 - Print Newline Escape Sequence](./Problems/general/q0-2-print-newline-escape-sequence) | General | `Medium` | c | [View](./Problems/general/q0-2-print-newline-escape-sequence) |
 | 2026-12-02 | [Q0.1 - Print Formatted Welcome Message](./Problems/general/q0-1-print-formatted-welcome-message) | General | `Medium` | c | [View](./Problems/general/q0-1-print-formatted-welcome-message) |
-| 2026-10-08 | [Q0.3 - Print Percent Symbols](./Problems/general/q0-3-print-percent-symbols) | General | `Medium` | c | [View](./Problems/general/q0-3-print-percent-symbols) |
 | 2026-10-08 | [Q0.4 - Print Literal Backslash](./Problems/general/q0-4-print-literal-backslash) | General | `Medium` | c | [View](./Problems/general/q0-4-print-literal-backslash) |
 
 ## 📂 Problem Index by Topic
@@ -24,9 +24,9 @@ Automated problem solving repository and day-to-day coding tracks powered by [SE
 <details>
 <summary><b>📁 General (4 Problems)</b></summary>
 
+- [Q0.3 - Print Percent Symbols](./Problems/general/q0-3-print-percent-symbols) — `Medium`
 - [Q0.2 - Print Newline Escape Sequence](./Problems/general/q0-2-print-newline-escape-sequence) — `Medium`
 - [Q0.1 - Print Formatted Welcome Message](./Problems/general/q0-1-print-formatted-welcome-message) — `Medium`
-- [Q0.3 - Print Percent Symbols](./Problems/general/q0-3-print-percent-symbols) — `Medium`
 - [Q0.4 - Print Literal Backslash](./Problems/general/q0-4-print-literal-backslash) — `Medium`
 
 </details>

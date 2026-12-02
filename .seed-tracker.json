@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "lastSynced": "2026-12-02T11:29:26.893Z",
+  "lastSynced": "2026-12-02T11:30:21.754Z",
   "problems": {
     "Q0.4": {
       "questionId": "Q0.4",
@@ -22,7 +22,7 @@
       "languages": [
         "c"
       ],
-      "lastSolvedAt": "2026-10-08T11:30:43.365Z"
+      "lastSolvedAt": "2026-12-02T11:30:21.754Z"
     },
     "Q0.1": {
       "questionId": "Q0.1",

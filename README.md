@@ -4,16 +4,17 @@ Automated problem solving repository and day-to-day coding tracks powered by [SE
 
 ## 📊 Progress & Statistics
 
-![Total Solved](https://img.shields.io/badge/Solved-4%20Problems-blue?style=for-the-badge&logo=codeforces) ![Easy](https://img.shields.io/badge/Easy-0-brightgreen?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-4-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Solved-5%20Problems-blue?style=for-the-badge&logo=codeforces) ![Easy](https://img.shields.io/badge/Easy-0-brightgreen?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-5-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
 
 ### 💻 Languages Breakdown
 
-- **C**: 4 solutions
+- **C**: 5 solutions
 
 ## 📅 Recent Activity (Day-to-Day Solving Log)
 
 | Date | Problem | Category | Difficulty | Languages | Folder |
 | :--- | :--- | :--- | :---: | :---: | :---: |
+| 2026-12-02 | [Q0.5 - Read and Print Integer](./Problems/general/q0-5-read-and-print-integer) | General | `Medium` | c | [View](./Problems/general/q0-5-read-and-print-integer) |
 | 2026-12-02 | [Q0.4 - Print Literal Backslash](./Problems/general/q0-4-print-literal-backslash) | General | `Medium` | c | [View](./Problems/general/q0-4-print-literal-backslash) |
 | 2026-12-02 | [Q0.3 - Print Percent Symbols](./Problems/general/q0-3-print-percent-symbols) | General | `Medium` | c | [View](./Problems/general/q0-3-print-percent-symbols) |
 | 2026-12-02 | [Q0.2 - Print Newline Escape Sequence](./Problems/general/q0-2-print-newline-escape-sequence) | General | `Medium` | c | [View](./Problems/general/q0-2-print-newline-escape-sequence) |
@@ -22,8 +23,9 @@ Automated problem solving repository and day-to-day coding tracks powered by [SE
 ## 📂 Problem Index by Topic
 
 <details>
-<summary><b>📁 General (4 Problems)</b></summary>
+<summary><b>📁 General (5 Problems)</b></summary>
 
+- [Q0.5 - Read and Print Integer](./Problems/general/q0-5-read-and-print-integer) — `Medium`
 - [Q0.4 - Print Literal Backslash](./Problems/general/q0-4-print-literal-backslash) — `Medium`
 - [Q0.3 - Print Percent Symbols](./Problems/general/q0-3-print-percent-symbols) — `Medium`
 - [Q0.2 - Print Newline Escape Sequence](./Problems/general/q0-2-print-newline-escape-sequence) — `Medium`

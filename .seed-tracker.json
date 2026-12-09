@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-09T18:33:28.713Z",
+  "lastSynced": "2026-12-09T18:35:06.066Z",
   "problems": {
     "Q0.4": {
       "questionId": "Q0.4",
@@ -70,6 +70,25 @@
         "c"
       ],
       "lastSolvedAt": "2026-12-02T11:31:37.020Z"
+    },
+    "Q0.143": {
+      "questionId": "Q0.143",
+      "title": "Read and Print Array Elements",
+      "slug": "basic-level-0-arrays-1",
+      "category": "Arrays",
+      "difficulty": "Beginner",
+      "level": 1,
+      "qbCategory": "CCD",
+      "tags": [
+        ".c",
+        "programming"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Level-1/Arrays/Q0.143-read-and-print-array-elements",
+      "languages": [
+        "c"
+      ],
+      "lastSolvedAt": "2026-12-09T18:35:06.065Z"
     }
   },
   "projects": {}

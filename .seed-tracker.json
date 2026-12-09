@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-09T18:35:06.066Z",
+  "lastSynced": "2026-12-09T18:36:13.106Z",
   "problems": {
     "Q0.4": {
       "questionId": "Q0.4",
@@ -89,6 +89,25 @@
         "c"
       ],
       "lastSolvedAt": "2026-12-09T18:35:06.065Z"
+    },
+    "Q0.144": {
+      "questionId": "Q0.144",
+      "title": "Sum of Array Elements",
+      "slug": "basic-level-0-arrays-2",
+      "category": "Arrays",
+      "difficulty": "Beginner",
+      "level": 1,
+      "qbCategory": "CCD",
+      "tags": [
+        ".c",
+        "programming"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Level-1/Arrays/Q0.144-sum-of-array-elements",
+      "languages": [
+        "c"
+      ],
+      "lastSolvedAt": "2026-12-09T18:36:13.106Z"
     }
   },
   "projects": {}

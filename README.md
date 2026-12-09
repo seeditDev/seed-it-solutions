@@ -9,12 +9,13 @@ Automated problem solving repository and day-to-day coding tracks powered by [SE
 ### 💻 Languages Breakdown
 
 - **C**: 5 solutions
+- **C++**: 1 solution
 
 ## 📅 Recent Activity (Day-to-Day Solving Log)
 
 | Date | Problem | Category | Difficulty | Languages | Folder |
 | :--- | :--- | :--- | :---: | :---: | :---: |
-| 2026-12-09 | [Q0.2 - Print Newline Escape Sequence](./Problems/general/q0-2-print-newline-escape-sequence) | General | `Medium` | c | [View](./Problems/general/q0-2-print-newline-escape-sequence) |
+| 2026-12-09 | [Q0.2 - Print Newline Escape Sequence](./Problems/general/q0-2-print-newline-escape-sequence) | General | `Medium` | c, c++ | [View](./Problems/general/q0-2-print-newline-escape-sequence) |
 | 2026-12-02 | [Q0.5 - Read and Print Integer](./Problems/general/q0-5-read-and-print-integer) | General | `Medium` | c | [View](./Problems/general/q0-5-read-and-print-integer) |
 | 2026-12-02 | [Q0.4 - Print Literal Backslash](./Problems/general/q0-4-print-literal-backslash) | General | `Medium` | c | [View](./Problems/general/q0-4-print-literal-backslash) |
 | 2026-12-02 | [Q0.3 - Print Percent Symbols](./Problems/general/q0-3-print-percent-symbols) | General | `Medium` | c | [View](./Problems/general/q0-3-print-percent-symbols) |

@@ -4,27 +4,28 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 ## Progress & Statistics
 
-![Total Solved](https://img.shields.io/badge/Solved-7%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-3-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-0-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-4-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Solved-8%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-4-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-0-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-4-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
 
 ## Progress by Level
 
 | Level / Track | Solved Problems | Categories Covered |
 | :--- | :---: | :--- |
-| **Level 1** | 3 | Arrays, Math |
+| **Level 1** | 4 | Arrays, Math |
 | **Topic Practice** | 4 | General |
 
 ### Languages Breakdown
 
 - **C**: 7 solutions
+- **JAVA**: 2 solutions
 - **C++**: 2 solutions
 - **PYTHON3**: 2 solutions
-- **JAVA**: 1 solution
 - **JAVASCRIPT**: 1 solution
 
 ## Recent Activity
 
 | Date | Problem | Level | Category | Difficulty | Languages | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2026-12-09 | [Q0.145 - Print Array in Reverse Order](./Problems/Level-1/Arrays/Q0.145-print-array-in-reverse-order) | Level 1 | Arrays | `Beginner` | java | [View](./Problems/Level-1/Arrays/Q0.145-print-array-in-reverse-order) |
 | 2026-12-09 | [Q0.144 - Sum of Array Elements](./Problems/Level-1/Arrays/Q0.144-sum-of-array-elements) | Level 1 | Arrays | `Beginner` | c | [View](./Problems/Level-1/Arrays/Q0.144-sum-of-array-elements) |
 | 2026-12-09 | [Q0.143 - Read and Print Array Elements](./Problems/Level-1/Arrays/Q0.143-read-and-print-array-elements) | Level 1 | Arrays | `Beginner` | c | [View](./Problems/Level-1/Arrays/Q0.143-read-and-print-array-elements) |
 | 2026-12-09 | [Q0.4 - Print Literal Backslash](./Problems/Level-1/Math/Q0.4-print-literal-backslash) | Level 1 | Math | `Beginner` | c, c++, python3 | [View](./Problems/Level-1/Math/Q0.4-print-literal-backslash) |
@@ -36,12 +37,13 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 ## Problem Index by Level & Category
 
 <details open>
-<summary><b>Level 1 (3 Problems)</b></summary>
+<summary><b>Level 1 (4 Problems)</b></summary>
 
-#### Arrays (2)
+#### Arrays (3)
 
 - [Q0.143 - Read and Print Array Elements](./Problems/Level-1/Arrays/Q0.143-read-and-print-array-elements) — `Beginner` (c)
 - [Q0.144 - Sum of Array Elements](./Problems/Level-1/Arrays/Q0.144-sum-of-array-elements) — `Beginner` (c)
+- [Q0.145 - Print Array in Reverse Order](./Problems/Level-1/Arrays/Q0.145-print-array-in-reverse-order) — `Beginner` (java)
 
 #### Math (1)
 

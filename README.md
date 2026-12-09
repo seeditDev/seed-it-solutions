@@ -18,10 +18,10 @@ Automated problem solving repository and day-to-day coding tracks powered by [SE
 
 | Date | Problem | Category | Difficulty | Languages | Folder |
 | :--- | :--- | :--- | :---: | :---: | :---: |
+| 2026-12-09 | [Q0.3 - Print Percent Symbols](./Problems/general/q0-3-print-percent-symbols) | General | `Medium` | c | [View](./Problems/general/q0-3-print-percent-symbols) |
 | 2026-12-09 | [Q0.2 - Print Newline Escape Sequence](./Problems/general/q0-2-print-newline-escape-sequence) | General | `Medium` | c, c++, java, python3, javascript | [View](./Problems/general/q0-2-print-newline-escape-sequence) |
 | 2026-12-02 | [Q0.5 - Read and Print Integer](./Problems/general/q0-5-read-and-print-integer) | General | `Medium` | c | [View](./Problems/general/q0-5-read-and-print-integer) |
 | 2026-12-02 | [Q0.4 - Print Literal Backslash](./Problems/general/q0-4-print-literal-backslash) | General | `Medium` | c | [View](./Problems/general/q0-4-print-literal-backslash) |
-| 2026-12-02 | [Q0.3 - Print Percent Symbols](./Problems/general/q0-3-print-percent-symbols) | General | `Medium` | c | [View](./Problems/general/q0-3-print-percent-symbols) |
 | 2026-12-02 | [Q0.1 - Print Formatted Welcome Message](./Problems/general/q0-1-print-formatted-welcome-message) | General | `Medium` | c | [View](./Problems/general/q0-1-print-formatted-welcome-message) |
 
 ## 📂 Problem Index by Topic
@@ -29,10 +29,10 @@ Automated problem solving repository and day-to-day coding tracks powered by [SE
 <details>
 <summary><b>📁 General (5 Problems)</b></summary>
 
+- [Q0.3 - Print Percent Symbols](./Problems/general/q0-3-print-percent-symbols) — `Medium`
 - [Q0.2 - Print Newline Escape Sequence](./Problems/general/q0-2-print-newline-escape-sequence) — `Medium`
 - [Q0.5 - Read and Print Integer](./Problems/general/q0-5-read-and-print-integer) — `Medium`
 - [Q0.4 - Print Literal Backslash](./Problems/general/q0-4-print-literal-backslash) — `Medium`
-- [Q0.3 - Print Percent Symbols](./Problems/general/q0-3-print-percent-symbols) — `Medium`
 - [Q0.1 - Print Formatted Welcome Message](./Problems/general/q0-1-print-formatted-welcome-message) — `Medium`
 
 </details>

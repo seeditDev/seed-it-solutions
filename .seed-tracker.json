@@ -1,17 +1,25 @@
 {
-  "version": "1.0.0",
-  "lastSynced": "2026-12-09T08:35:16.021Z",
+  "version": "2.0.0",
+  "lastSynced": "2026-12-09T18:30:42.604Z",
   "problems": {
     "Q0.4": {
       "questionId": "Q0.4",
       "title": "Print Literal Backslash",
-      "category": "General",
-      "difficulty": "Medium",
-      "folderPath": "Problems/general/q0-4-print-literal-backslash",
+      "slug": "basic-level-0-datatypes-4",
+      "category": "Math",
+      "difficulty": "Beginner",
+      "level": 1,
+      "qbCategory": "CCD",
+      "tags": [
+        ".c",
+        "programming"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Level-1/Math/Q0.4-print-literal-backslash",
       "languages": [
         "c"
       ],
-      "lastSolvedAt": "2026-12-02T11:30:48.173Z"
+      "lastSolvedAt": "2026-12-09T18:30:42.604Z"
     },
     "Q0.3": {
       "questionId": "Q0.3",
@@ -61,5 +69,6 @@
       ],
       "lastSolvedAt": "2026-12-02T11:31:37.020Z"
     }
-  }
+  },
+  "projects": {}
 }

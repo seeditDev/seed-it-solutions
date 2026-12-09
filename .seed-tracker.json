@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-09T18:31:49.377Z",
+  "lastSynced": "2026-12-09T18:33:28.713Z",
   "problems": {
     "Q0.4": {
       "questionId": "Q0.4",
@@ -18,9 +18,10 @@
       "folderPath": "Problems/Level-1/Math/Q0.4-print-literal-backslash",
       "languages": [
         "c",
-        "c++"
+        "c++",
+        "python3"
       ],
-      "lastSolvedAt": "2026-12-09T18:31:49.377Z"
+      "lastSolvedAt": "2026-12-09T18:33:28.712Z"
     },
     "Q0.3": {
       "questionId": "Q0.3",

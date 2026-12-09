@@ -17,15 +17,15 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 - **C**: 5 solutions
 - **C++**: 2 solutions
+- **PYTHON3**: 2 solutions
 - **JAVA**: 1 solution
-- **PYTHON3**: 1 solution
 - **JAVASCRIPT**: 1 solution
 
 ## Recent Activity
 
 | Date | Problem | Level | Category | Difficulty | Languages | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
-| 2026-12-09 | [Q0.4 - Print Literal Backslash](./Problems/Level-1/Math/Q0.4-print-literal-backslash) | Level 1 | Math | `Beginner` | c, c++ | [View](./Problems/Level-1/Math/Q0.4-print-literal-backslash) |
+| 2026-12-09 | [Q0.4 - Print Literal Backslash](./Problems/Level-1/Math/Q0.4-print-literal-backslash) | Level 1 | Math | `Beginner` | c, c++, python3 | [View](./Problems/Level-1/Math/Q0.4-print-literal-backslash) |
 | 2026-12-09 | [Q0.3 - Print Percent Symbols](./Problems/general/q0-3-print-percent-symbols) | Topic Practice | General | `Medium` | c | [View](./Problems/general/q0-3-print-percent-symbols) |
 | 2026-12-09 | [Q0.2 - Print Newline Escape Sequence](./Problems/general/q0-2-print-newline-escape-sequence) | Topic Practice | General | `Medium` | c, c++, java, python3, javascript | [View](./Problems/general/q0-2-print-newline-escape-sequence) |
 | 2026-12-02 | [Q0.5 - Read and Print Integer](./Problems/general/q0-5-read-and-print-integer) | Topic Practice | General | `Medium` | c | [View](./Problems/general/q0-5-read-and-print-integer) |
@@ -38,7 +38,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 #### Math (1)
 
-- [Q0.4 - Print Literal Backslash](./Problems/Level-1/Math/Q0.4-print-literal-backslash) — `Beginner` (c, c++)
+- [Q0.4 - Print Literal Backslash](./Problems/Level-1/Math/Q0.4-print-literal-backslash) — `Beginner` (c, c++, python3)
 
 </details>
 

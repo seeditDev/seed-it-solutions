@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "lastSynced": "2026-12-09T06:21:57.644Z",
+  "lastSynced": "2026-12-09T06:23:28.011Z",
   "problems": {
     "Q0.4": {
       "questionId": "Q0.4",
@@ -46,7 +46,7 @@
         "c++",
         "java"
       ],
-      "lastSolvedAt": "2026-12-09T06:21:57.644Z"
+      "lastSolvedAt": "2026-12-09T06:23:28.011Z"
     },
     "Q0.5": {
       "questionId": "Q0.5",

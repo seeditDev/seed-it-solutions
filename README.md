@@ -4,13 +4,14 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 ## Progress & Statistics
 
-![Total Solved](https://img.shields.io/badge/Solved-8%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-4-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-0-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-4-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Solved-9%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-4-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-1-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-4-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
 
 ## Progress by Level
 
 | Level / Track | Solved Problems | Categories Covered |
 | :--- | :---: | :--- |
 | **Level 1** | 4 | Arrays, Math |
+| **Course Practice** | 1 | C |
 | **Topic Practice** | 4 | General |
 
 ### Languages Breakdown
@@ -19,12 +20,14 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 - **JAVA**: 2 solutions
 - **C++**: 2 solutions
 - **PYTHON3**: 2 solutions
+- **CPP**: 1 solution
 - **JAVASCRIPT**: 1 solution
 
 ## Recent Activity
 
 | Date | Problem | Level | Category | Difficulty | Languages | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2026-12-10 | [CDEV004 - Display Welcome Message](./Problems/Course-Practice/C/CDEV004-display-welcome-message) | Course Practice | C | `Easy` | cpp | [View](./Problems/Course-Practice/C/CDEV004-display-welcome-message) |
 | 2026-12-09 | [Q0.145 - Print Array in Reverse Order](./Problems/Level-1/Arrays/Q0.145-print-array-in-reverse-order) | Level 1 | Arrays | `Beginner` | java | [View](./Problems/Level-1/Arrays/Q0.145-print-array-in-reverse-order) |
 | 2026-12-09 | [Q0.144 - Sum of Array Elements](./Problems/Level-1/Arrays/Q0.144-sum-of-array-elements) | Level 1 | Arrays | `Beginner` | c | [View](./Problems/Level-1/Arrays/Q0.144-sum-of-array-elements) |
 | 2026-12-09 | [Q0.143 - Read and Print Array Elements](./Problems/Level-1/Arrays/Q0.143-read-and-print-array-elements) | Level 1 | Arrays | `Beginner` | c | [View](./Problems/Level-1/Arrays/Q0.143-read-and-print-array-elements) |
@@ -48,6 +51,15 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 #### Math (1)
 
 - [Q0.4 - Print Literal Backslash](./Problems/Level-1/Math/Q0.4-print-literal-backslash) — `Beginner` (c, c++, python3)
+
+</details>
+
+<details open>
+<summary><b>Course Practice (1 Problem)</b></summary>
+
+#### C (1)
+
+- [CDEV004 - Display Welcome Message](./Problems/Course-Practice/C/CDEV004-display-welcome-message) — `Easy` (cpp)
 
 </details>
 

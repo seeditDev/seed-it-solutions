@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-09T18:38:50.097Z",
+  "lastSynced": "2026-12-10T07:43:18.106Z",
   "problems": {
     "Q0.4": {
       "questionId": "Q0.4",
@@ -127,6 +127,24 @@
         "java"
       ],
       "lastSolvedAt": "2026-12-09T18:38:50.097Z"
+    },
+    "CDEV004": {
+      "questionId": "CDEV004",
+      "title": "Display Welcome Message",
+      "slug": "",
+      "category": "C",
+      "difficulty": "Easy",
+      "level": null,
+      "qbCategory": "",
+      "tags": [
+        "C"
+      ],
+      "isCourseProblem": true,
+      "folderPath": "Problems/Course-Practice/C/CDEV004-display-welcome-message",
+      "languages": [
+        "cpp"
+      ],
+      "lastSolvedAt": "2026-12-10T07:43:18.106Z"
     }
   },
   "projects": {}

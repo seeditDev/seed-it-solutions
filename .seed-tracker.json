@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-10T07:43:18.106Z",
+  "lastSynced": "2026-12-10T07:45:05.860Z",
   "problems": {
     "Q0.4": {
       "questionId": "Q0.4",
@@ -145,6 +145,24 @@
         "cpp"
       ],
       "lastSolvedAt": "2026-12-10T07:43:18.106Z"
+    },
+    "CDEV004B": {
+      "questionId": "CDEV004B",
+      "title": "Hello World!!",
+      "slug": "",
+      "category": "C",
+      "difficulty": "Easy",
+      "level": null,
+      "qbCategory": "",
+      "tags": [
+        "C"
+      ],
+      "isCourseProblem": true,
+      "folderPath": "Problems/Course-Practice/C/CDEV004B-hello-world",
+      "languages": [
+        "cpp"
+      ],
+      "lastSolvedAt": "2026-12-10T07:45:05.860Z"
     }
   },
   "projects": {}

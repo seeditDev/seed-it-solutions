@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-11T11:18:57.811Z",
+  "lastSynced": "2026-12-11T11:19:36.172Z",
   "problems": {
     "Q0.4": {
       "questionId": "Q0.4",
@@ -172,6 +172,24 @@
         "c"
       ],
       "lastSolvedAt": "2026-12-11T11:18:57.811Z"
+    },
+    "CDEV006B": {
+      "questionId": "CDEV006B",
+      "title": "Practice Printing",
+      "slug": "",
+      "category": "C",
+      "difficulty": "Easy",
+      "level": null,
+      "qbCategory": "",
+      "tags": [
+        "C"
+      ],
+      "isCourseProblem": true,
+      "folderPath": "Problems/Course-Practice/C/CDEV006B-practice-printing",
+      "languages": [
+        "c"
+      ],
+      "lastSolvedAt": "2026-12-11T11:19:36.172Z"
     }
   },
   "projects": {}

@@ -4,19 +4,19 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 ## Progress & Statistics
 
-![Total Solved](https://img.shields.io/badge/Solved-10%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-5-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-2-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-3-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Solved-11%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-5-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-3-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-3-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
 
 ## Progress by Level
 
 | Level / Track | Solved Problems | Categories Covered |
 | :--- | :---: | :--- |
 | **Level 1** | 5 | Arrays, Math |
-| **Course Practice** | 2 | C |
+| **Course Practice** | 3 | C |
 | **Topic Practice** | 3 | General |
 
 ### Languages Breakdown
 
-- **C**: 8 solutions
+- **C**: 9 solutions
 - **CPP**: 2 solutions
 - **C++**: 2 solutions
 - **JAVA**: 2 solutions
@@ -27,6 +27,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 | Date | Problem | Level | Category | Difficulty | Languages | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2026-12-11 | [CDEV006B - Practice Printing](./Problems/Course-Practice/C/CDEV006B-practice-printing) | Course Practice | C | `Easy` | c | [View](./Problems/Course-Practice/C/CDEV006B-practice-printing) |
 | 2026-12-11 | [CDEV004B - Hello World!!](./Problems/Course-Practice/C/CDEV004B-hello-world) | Course Practice | C | `Easy` | cpp, c | [View](./Problems/Course-Practice/C/CDEV004B-hello-world) |
 | 2026-12-11 | [CDEV004 - Display Welcome Message](./Problems/Course-Practice/C/CDEV004-display-welcome-message) | Course Practice | C | `Easy` | cpp | [View](./Problems/Course-Practice/C/CDEV004-display-welcome-message) |
 | 2026-12-11 | [Q0.2 - Print Newline Escape Sequence](./Problems/Level-1/Math/Q0.2-print-newline-escape-sequence) | Level 1 | Math | `Beginner` | c, c++, java, python3, javascript | [View](./Problems/Level-1/Math/Q0.2-print-newline-escape-sequence) |
@@ -57,12 +58,13 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 </details>
 
 <details open>
-<summary><b>Course Practice (2 Problems)</b></summary>
+<summary><b>Course Practice (3 Problems)</b></summary>
 
-#### C (2)
+#### C (3)
 
 - [CDEV004 - Display Welcome Message](./Problems/Course-Practice/C/CDEV004-display-welcome-message) — `Easy` (cpp)
 - [CDEV004B - Hello World!!](./Problems/Course-Practice/C/CDEV004B-hello-world) — `Easy` (cpp, c)
+- [CDEV006B - Practice Printing](./Problems/Course-Practice/C/CDEV006B-practice-printing) — `Easy` (c)
 
 </details>
 

@@ -18,16 +18,16 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 - **C**: 9 solutions
 - **C++**: 3 solutions
+- **PYTHON3**: 3 solutions
 - **CPP**: 2 solutions
 - **JAVA**: 2 solutions
-- **PYTHON3**: 2 solutions
 - **JAVASCRIPT**: 1 solution
 
 ## Recent Activity
 
 | Date | Problem | Level | Category | Difficulty | Languages | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
-| 2026-12-11 | [Q0.3 - Print Percent Symbols](./Problems/Level-1/Math/Q0.3-print-percent-symbols) | Level 1 | Math | `Beginner` | c, c++ | [View](./Problems/Level-1/Math/Q0.3-print-percent-symbols) |
+| 2026-12-11 | [Q0.3 - Print Percent Symbols](./Problems/Level-1/Math/Q0.3-print-percent-symbols) | Level 1 | Math | `Beginner` | c, c++, python3 | [View](./Problems/Level-1/Math/Q0.3-print-percent-symbols) |
 | 2026-12-11 | [CDEV006B - Practice Printing](./Problems/Course-Practice/C/CDEV006B-practice-printing) | Course Practice | C | `Easy` | c | [View](./Problems/Course-Practice/C/CDEV006B-practice-printing) |
 | 2026-12-11 | [CDEV004B - Hello World!!](./Problems/Course-Practice/C/CDEV004B-hello-world) | Course Practice | C | `Easy` | cpp, c | [View](./Problems/Course-Practice/C/CDEV004B-hello-world) |
 | 2026-12-11 | [CDEV004 - Display Welcome Message](./Problems/Course-Practice/C/CDEV004-display-welcome-message) | Course Practice | C | `Easy` | cpp | [View](./Problems/Course-Practice/C/CDEV004-display-welcome-message) |
@@ -53,7 +53,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 #### Math (3)
 
 - [Q0.2 - Print Newline Escape Sequence](./Problems/Level-1/Math/Q0.2-print-newline-escape-sequence) — `Beginner` (c, c++, java, python3, javascript)
-- [Q0.3 - Print Percent Symbols](./Problems/Level-1/Math/Q0.3-print-percent-symbols) — `Beginner` (c, c++)
+- [Q0.3 - Print Percent Symbols](./Problems/Level-1/Math/Q0.3-print-percent-symbols) — `Beginner` (c, c++, python3)
 - [Q0.4 - Print Literal Backslash](./Problems/Level-1/Math/Q0.4-print-literal-backslash) — `Beginner` (c, c++, python3)
 
 </details>

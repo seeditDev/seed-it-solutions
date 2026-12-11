@@ -4,29 +4,30 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 ## Progress & Statistics
 
-![Total Solved](https://img.shields.io/badge/Solved-10%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-4-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-2-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-4-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Solved-10%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-5-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-2-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-3-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
 
 ## Progress by Level
 
 | Level / Track | Solved Problems | Categories Covered |
 | :--- | :---: | :--- |
-| **Level 1** | 4 | Arrays, Math |
+| **Level 1** | 5 | Arrays, Math |
 | **Course Practice** | 2 | C |
-| **Topic Practice** | 4 | General |
+| **Topic Practice** | 3 | General |
 
 ### Languages Breakdown
 
 - **C**: 7 solutions
-- **CPP**: 2 solutions
-- **JAVA**: 2 solutions
 - **C++**: 2 solutions
+- **JAVA**: 2 solutions
 - **PYTHON3**: 2 solutions
+- **CPP**: 2 solutions
 - **JAVASCRIPT**: 1 solution
 
 ## Recent Activity
 
 | Date | Problem | Level | Category | Difficulty | Languages | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2026-12-11 | [Q0.2 - Print Newline Escape Sequence](./Problems/Level-1/Math/Q0.2-print-newline-escape-sequence) | Level 1 | Math | `Beginner` | c, c++, java, python3, javascript | [View](./Problems/Level-1/Math/Q0.2-print-newline-escape-sequence) |
 | 2026-12-10 | [CDEV004B - Hello World!!](./Problems/Course-Practice/C/CDEV004B-hello-world) | Course Practice | C | `Easy` | cpp | [View](./Problems/Course-Practice/C/CDEV004B-hello-world) |
 | 2026-12-10 | [CDEV004 - Display Welcome Message](./Problems/Course-Practice/C/CDEV004-display-welcome-message) | Course Practice | C | `Easy` | cpp | [View](./Problems/Course-Practice/C/CDEV004-display-welcome-message) |
 | 2026-12-09 | [Q0.145 - Print Array in Reverse Order](./Problems/Level-1/Arrays/Q0.145-print-array-in-reverse-order) | Level 1 | Arrays | `Beginner` | java | [View](./Problems/Level-1/Arrays/Q0.145-print-array-in-reverse-order) |
@@ -34,14 +35,13 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 | 2026-12-09 | [Q0.143 - Read and Print Array Elements](./Problems/Level-1/Arrays/Q0.143-read-and-print-array-elements) | Level 1 | Arrays | `Beginner` | c | [View](./Problems/Level-1/Arrays/Q0.143-read-and-print-array-elements) |
 | 2026-12-09 | [Q0.4 - Print Literal Backslash](./Problems/Level-1/Math/Q0.4-print-literal-backslash) | Level 1 | Math | `Beginner` | c, c++, python3 | [View](./Problems/Level-1/Math/Q0.4-print-literal-backslash) |
 | 2026-12-09 | [Q0.3 - Print Percent Symbols](./Problems/general/q0-3-print-percent-symbols) | Topic Practice | General | `Medium` | c | [View](./Problems/general/q0-3-print-percent-symbols) |
-| 2026-12-09 | [Q0.2 - Print Newline Escape Sequence](./Problems/general/q0-2-print-newline-escape-sequence) | Topic Practice | General | `Medium` | c, c++, java, python3, javascript | [View](./Problems/general/q0-2-print-newline-escape-sequence) |
 | 2026-12-02 | [Q0.5 - Read and Print Integer](./Problems/general/q0-5-read-and-print-integer) | Topic Practice | General | `Medium` | c | [View](./Problems/general/q0-5-read-and-print-integer) |
 | 2026-12-02 | [Q0.1 - Print Formatted Welcome Message](./Problems/general/q0-1-print-formatted-welcome-message) | Topic Practice | General | `Medium` | c | [View](./Problems/general/q0-1-print-formatted-welcome-message) |
 
 ## Problem Index by Level & Category
 
 <details open>
-<summary><b>Level 1 (4 Problems)</b></summary>
+<summary><b>Level 1 (5 Problems)</b></summary>
 
 #### Arrays (3)
 
@@ -49,8 +49,9 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 - [Q0.144 - Sum of Array Elements](./Problems/Level-1/Arrays/Q0.144-sum-of-array-elements) — `Beginner` (c)
 - [Q0.145 - Print Array in Reverse Order](./Problems/Level-1/Arrays/Q0.145-print-array-in-reverse-order) — `Beginner` (java)
 
-#### Math (1)
+#### Math (2)
 
+- [Q0.2 - Print Newline Escape Sequence](./Problems/Level-1/Math/Q0.2-print-newline-escape-sequence) — `Beginner` (c, c++, java, python3, javascript)
 - [Q0.4 - Print Literal Backslash](./Problems/Level-1/Math/Q0.4-print-literal-backslash) — `Beginner` (c, c++, python3)
 
 </details>
@@ -66,12 +67,11 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 </details>
 
 <details open>
-<summary><b>Topic Practice (4 Problems)</b></summary>
+<summary><b>Topic Practice (3 Problems)</b></summary>
 
-#### General (4)
+#### General (3)
 
 - [Q0.1 - Print Formatted Welcome Message](./Problems/general/q0-1-print-formatted-welcome-message) — `Medium` (c)
-- [Q0.2 - Print Newline Escape Sequence](./Problems/general/q0-2-print-newline-escape-sequence) — `Medium` (c, c++, java, python3, javascript)
 - [Q0.3 - Print Percent Symbols](./Problems/general/q0-3-print-percent-symbols) — `Medium` (c)
 - [Q0.5 - Read and Print Integer](./Problems/general/q0-5-read-and-print-integer) — `Medium` (c)
 

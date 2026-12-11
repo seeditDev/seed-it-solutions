@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-11T11:18:26.102Z",
+  "lastSynced": "2026-12-11T11:18:57.811Z",
   "problems": {
     "Q0.4": {
       "questionId": "Q0.4",
@@ -168,9 +168,10 @@
       "isCourseProblem": true,
       "folderPath": "Problems/Course-Practice/C/CDEV004B-hello-world",
       "languages": [
-        "cpp"
+        "cpp",
+        "c"
       ],
-      "lastSolvedAt": "2026-12-10T07:45:05.860Z"
+      "lastSolvedAt": "2026-12-11T11:18:57.811Z"
     }
   },
   "projects": {}

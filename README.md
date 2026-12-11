@@ -17,19 +17,19 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 ### Languages Breakdown
 
 - **C**: 7 solutions
+- **CPP**: 2 solutions
 - **C++**: 2 solutions
 - **JAVA**: 2 solutions
 - **PYTHON3**: 2 solutions
-- **CPP**: 2 solutions
 - **JAVASCRIPT**: 1 solution
 
 ## Recent Activity
 
 | Date | Problem | Level | Category | Difficulty | Languages | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2026-12-11 | [CDEV004 - Display Welcome Message](./Problems/Course-Practice/C/CDEV004-display-welcome-message) | Course Practice | C | `Easy` | cpp | [View](./Problems/Course-Practice/C/CDEV004-display-welcome-message) |
 | 2026-12-11 | [Q0.2 - Print Newline Escape Sequence](./Problems/Level-1/Math/Q0.2-print-newline-escape-sequence) | Level 1 | Math | `Beginner` | c, c++, java, python3, javascript | [View](./Problems/Level-1/Math/Q0.2-print-newline-escape-sequence) |
 | 2026-12-10 | [CDEV004B - Hello World!!](./Problems/Course-Practice/C/CDEV004B-hello-world) | Course Practice | C | `Easy` | cpp | [View](./Problems/Course-Practice/C/CDEV004B-hello-world) |
-| 2026-12-10 | [CDEV004 - Display Welcome Message](./Problems/Course-Practice/C/CDEV004-display-welcome-message) | Course Practice | C | `Easy` | cpp | [View](./Problems/Course-Practice/C/CDEV004-display-welcome-message) |
 | 2026-12-09 | [Q0.145 - Print Array in Reverse Order](./Problems/Level-1/Arrays/Q0.145-print-array-in-reverse-order) | Level 1 | Arrays | `Beginner` | java | [View](./Problems/Level-1/Arrays/Q0.145-print-array-in-reverse-order) |
 | 2026-12-09 | [Q0.144 - Sum of Array Elements](./Problems/Level-1/Arrays/Q0.144-sum-of-array-elements) | Level 1 | Arrays | `Beginner` | c | [View](./Problems/Level-1/Arrays/Q0.144-sum-of-array-elements) |
 | 2026-12-09 | [Q0.143 - Read and Print Array Elements](./Problems/Level-1/Arrays/Q0.143-read-and-print-array-elements) | Level 1 | Arrays | `Beginner` | c | [View](./Problems/Level-1/Arrays/Q0.143-read-and-print-array-elements) |

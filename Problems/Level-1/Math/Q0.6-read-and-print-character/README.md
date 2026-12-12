@@ -8,5 +8,4 @@
 
 ## Problem
 
-**Accept a character as input and print it**
-Write a program to accept a character as input from the user and print it.
+Solved on SEED-IT Platform.

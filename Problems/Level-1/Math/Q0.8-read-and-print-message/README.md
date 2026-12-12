@@ -8,4 +8,5 @@
 
 ## Problem
 
-Solved on SEED-IT Platform.
+**Accept a message as input and print it
+Write a program to accept a message as input from the user and print it

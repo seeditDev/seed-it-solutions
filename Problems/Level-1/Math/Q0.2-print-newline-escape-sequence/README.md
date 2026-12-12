@@ -4,8 +4,9 @@
 - **Category:** Math
 - **Level:** Level 1
 - **Language:** javascript
-- **Synced From:** SEEDit Mobile
+- **Synced From:** SEEDit Mobile (https://seedit.site)
 
 ## Problem
 
-Solved on SEED-IT Platform.
+Print the following output:
+\n

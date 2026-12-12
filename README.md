@@ -8,19 +8,20 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 ### Languages Breakdown
 
-- **CODE**: 11 solutions
+- **CODE**: 10 solutions
+- **JAVASCRIPT**: 1 solution
 - **C**: 1 solution
 
 ## Recent Activity
 
 | Date | Problem | Level | Category | Difficulty | Language | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2026-12-12 | [Q0.2 - Print Newline Escape Sequence](./Problems/Level-1/Math/Q0.2-print-newline-escape-sequence) | Level 1 | Math | `Beginner` | javascript | [View](./Problems/Level-1/Math/Q0.2-print-newline-escape-sequence) |
 | 2026-12-12 | [Q0.11 - Sum of Two Integers](./Problems/Level-1/Math/Q0.11-sum-of-two-integers) | Level 1 | Math | `Beginner` | c | [View](./Problems/Level-1/Math/Q0.11-sum-of-two-integers) |
 | 2026-12-11 | [Q0.3 - Print Percent Symbols](./Problems/Level-1/Math/Q0.3-print-percent-symbols) | Level 1 | Math | `Beginner` | code | [View](./Problems/Level-1/Math/Q0.3-print-percent-symbols) |
 | 2026-12-11 | [CDEV006B - Practice Printing](./Problems/Course-Practice/C/CDEV006B-practice-printing) | Practice | C | `Easy` | code | [View](./Problems/Course-Practice/C/CDEV006B-practice-printing) |
 | 2026-12-11 | [CDEV004B - Hello World!!](./Problems/Course-Practice/C/CDEV004B-hello-world) | Practice | C | `Easy` | code | [View](./Problems/Course-Practice/C/CDEV004B-hello-world) |
 | 2026-12-11 | [CDEV004 - Display Welcome Message](./Problems/Course-Practice/C/CDEV004-display-welcome-message) | Practice | C | `Easy` | code | [View](./Problems/Course-Practice/C/CDEV004-display-welcome-message) |
-| 2026-12-11 | [Q0.2 - Print Newline Escape Sequence](./Problems/Level-1/Math/Q0.2-print-newline-escape-sequence) | Level 1 | Math | `Beginner` | code | [View](./Problems/Level-1/Math/Q0.2-print-newline-escape-sequence) |
 | 2026-12-09 | [Q0.145 - Print Array in Reverse Order](./Problems/Level-1/Arrays/Q0.145-print-array-in-reverse-order) | Level 1 | Arrays | `Beginner` | code | [View](./Problems/Level-1/Arrays/Q0.145-print-array-in-reverse-order) |
 | 2026-12-09 | [Q0.144 - Sum of Array Elements](./Problems/Level-1/Arrays/Q0.144-sum-of-array-elements) | Level 1 | Arrays | `Beginner` | code | [View](./Problems/Level-1/Arrays/Q0.144-sum-of-array-elements) |
 | 2026-12-09 | [Q0.143 - Read and Print Array Elements](./Problems/Level-1/Arrays/Q0.143-read-and-print-array-elements) | Level 1 | Arrays | `Beginner` | code | [View](./Problems/Level-1/Arrays/Q0.143-read-and-print-array-elements) |
@@ -33,7 +34,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 <details open>
 <summary><b>Level 1 (7 Problems)</b></summary>
 
-- [Q0.2 — Print Newline Escape Sequence](./Problems/Level-1/Math/Q0.2-print-newline-escape-sequence) `Beginner` · code
+- [Q0.2 — Print Newline Escape Sequence](./Problems/Level-1/Math/Q0.2-print-newline-escape-sequence) `Beginner` · javascript
 - [Q0.3 — Print Percent Symbols](./Problems/Level-1/Math/Q0.3-print-percent-symbols) `Beginner` · code
 - [Q0.4 — Print Literal Backslash](./Problems/Level-1/Math/Q0.4-print-literal-backslash) `Beginner` · code
 - [Q0.11 — Sum of Two Integers](./Problems/Level-1/Math/Q0.11-sum-of-two-integers) `Beginner` · c

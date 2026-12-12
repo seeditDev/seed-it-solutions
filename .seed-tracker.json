@@ -4,23 +4,18 @@
     "Q0.4": {
       "questionId": "Q0.4",
       "title": "Print Literal Backslash",
-      "slug": "basic-level-0-datatypes-4",
+      "level": 1,
       "category": "Math",
       "difficulty": "Beginner",
-      "level": 1,
-      "qbCategory": "CCD",
-      "tags": [
-        ".c",
-        "programming"
-      ],
-      "isCourseProblem": false,
-      "folderPath": "Problems/Level-1/Math/Q0.4-print-literal-backslash",
+      "language": "python",
       "languages": [
         "c",
         "c++",
-        "python3"
+        "python3",
+        "python"
       ],
-      "lastSolvedAt": "2026-12-09T18:33:28.712Z"
+      "folderPath": "Problems/Level-1/Math/Q0.4-print-literal-backslash",
+      "lastSolvedAt": "2026-12-12T23:49:53.957Z"
     },
     "Q0.3": {
       "questionId": "Q0.3",
@@ -209,5 +204,5 @@
     }
   },
   "projects": {},
-  "lastSynced": "2026-12-12T21:16:10.349Z"
+  "lastSynced": "2026-12-12T23:49:53.957Z"
 }

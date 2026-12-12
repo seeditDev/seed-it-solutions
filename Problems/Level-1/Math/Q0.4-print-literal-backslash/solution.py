@@ -1,3 +1,13 @@
+"""
+Problem: Q0.4 - Print Literal Backslash
+Category: Math
+Difficulty: Beginner
+Level: Level 1
+Platform: SEED-IT Platform (https://seedit.site)
+Date Solved: 2026-12-13
+Language: python
+"""
+
 import sys, json, math, collections, itertools, heapq, bisect, functools
 from functools import reduce
 from typing import *
@@ -6,7 +16,7 @@ import sys
 
 def main():
     # Write your solution here
-    print("\\");
+    print ("\\");
     pass
 
 if __name__ == '__main__':

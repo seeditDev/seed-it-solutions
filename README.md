@@ -28,8 +28,8 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 | Date | Problem | Level | Category | Difficulty | Languages | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
-| 2026-12-13 | [Q0.10 - Check Odd or Even Number](./Problems/Level-1/Math/Q0.10-check-odd-or-even-number) | Level 1 | Math | `Beginner` | c | [View](./Problems/Level-1/Math/Q0.10-check-odd-or-even-number) |
 | 2026-12-13 | [Q0.4 - Print Literal Backslash](./Problems/Level-1/Math/Q0.4-print-literal-backslash) | Level 1 | Math | `Beginner` | c, c++, python3, python, java, javascript | [View](./Problems/Level-1/Math/Q0.4-print-literal-backslash) |
+| 2026-12-13 | [Q0.10 - Check Odd or Even Number](./Problems/Level-1/Math/Q0.10-check-odd-or-even-number) | Level 1 | Math | `Beginner` | c | [View](./Problems/Level-1/Math/Q0.10-check-odd-or-even-number) |
 | 2026-12-13 | [Q0.2 - Print Newline Escape Sequence](./Problems/Level-1/Math/Q0.2-print-newline-escape-sequence) | Level 1 | Math | `Beginner` | c, c++, java, python3, javascript | [View](./Problems/Level-1/Math/Q0.2-print-newline-escape-sequence) |
 | 2026-12-12 | [Q0.11 - Sum of Two Integers](./Problems/Level-1/Math/Q0.11-sum-of-two-integers) | Level 1 | Math | `Beginner` | c | [View](./Problems/Level-1/Math/Q0.11-sum-of-two-integers) |
 | 2026-12-11 | [Q0.3 - Print Percent Symbols](./Problems/Level-1/Math/Q0.3-print-percent-symbols) | Level 1 | Math | `Beginner` | c, c++, python3 | [View](./Problems/Level-1/Math/Q0.3-print-percent-symbols) |

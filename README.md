@@ -9,7 +9,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 ### Languages Breakdown
 
 - **CODE**: 9 solutions
-- **JAVASCRIPT**: 1 solution
+- **JAVA**: 1 solution
 - **PYTHON**: 1 solution
 - **C**: 1 solution
 
@@ -17,8 +17,8 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 | Date | Problem | Level | Category | Difficulty | Language | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2026-12-13 | [Q0.2 - Print Newline Escape Sequence](./Problems/Level-1/Math/Q0.2-print-newline-escape-sequence) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.2-print-newline-escape-sequence) |
 | 2026-12-12 | [Q0.4 - Print Literal Backslash](./Problems/Level-1/Math/Q0.4-print-literal-backslash) | Level 1 | Math | `Beginner` | python | [View](./Problems/Level-1/Math/Q0.4-print-literal-backslash) |
-| 2026-12-12 | [Q0.2 - Print Newline Escape Sequence](./Problems/Level-1/Math/Q0.2-print-newline-escape-sequence) | Level 1 | Math | `Beginner` | javascript | [View](./Problems/Level-1/Math/Q0.2-print-newline-escape-sequence) |
 | 2026-12-12 | [Q0.11 - Sum of Two Integers](./Problems/Level-1/Math/Q0.11-sum-of-two-integers) | Level 1 | Math | `Beginner` | c | [View](./Problems/Level-1/Math/Q0.11-sum-of-two-integers) |
 | 2026-12-11 | [Q0.3 - Print Percent Symbols](./Problems/Level-1/Math/Q0.3-print-percent-symbols) | Level 1 | Math | `Beginner` | code | [View](./Problems/Level-1/Math/Q0.3-print-percent-symbols) |
 | 2026-12-11 | [CDEV006B - Practice Printing](./Problems/Course-Practice/C/CDEV006B-practice-printing) | Practice | C | `Easy` | code | [View](./Problems/Course-Practice/C/CDEV006B-practice-printing) |
@@ -35,7 +35,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 <details open>
 <summary><b>Level 1 (7 Problems)</b></summary>
 
-- [Q0.2 — Print Newline Escape Sequence](./Problems/Level-1/Math/Q0.2-print-newline-escape-sequence) `Beginner` · javascript
+- [Q0.2 — Print Newline Escape Sequence](./Problems/Level-1/Math/Q0.2-print-newline-escape-sequence) `Beginner` · java
 - [Q0.3 — Print Percent Symbols](./Problems/Level-1/Math/Q0.3-print-percent-symbols) `Beginner` · code
 - [Q0.4 — Print Literal Backslash](./Problems/Level-1/Math/Q0.4-print-literal-backslash) `Beginner` · python
 - [Q0.11 — Sum of Two Integers](./Problems/Level-1/Math/Q0.11-sum-of-two-integers) `Beginner` · c

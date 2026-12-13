@@ -19,7 +19,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 - **C**: 10 solutions
 - **C++**: 3 solutions
 - **PYTHON3**: 3 solutions
-- **JAVA**: 2 solutions
+- **JAVA**: 3 solutions
 - **CPP**: 2 solutions
 - **PYTHON**: 1 solution
 - **JAVASCRIPT**: 1 solution
@@ -28,7 +28,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 | Date | Problem | Level | Category | Difficulty | Languages | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
-| 2026-12-13 | [Q0.4 - Print Literal Backslash](./Problems/Level-1/Math/Q0.4-print-literal-backslash) | Level 1 | Math | `Beginner` | c, c++, python3, python | [View](./Problems/Level-1/Math/Q0.4-print-literal-backslash) |
+| 2026-12-13 | [Q0.4 - Print Literal Backslash](./Problems/Level-1/Math/Q0.4-print-literal-backslash) | Level 1 | Math | `Beginner` | c, c++, python3, python, java | [View](./Problems/Level-1/Math/Q0.4-print-literal-backslash) |
 | 2026-12-13 | [Q0.2 - Print Newline Escape Sequence](./Problems/Level-1/Math/Q0.2-print-newline-escape-sequence) | Level 1 | Math | `Beginner` | c, c++, java, python3, javascript | [View](./Problems/Level-1/Math/Q0.2-print-newline-escape-sequence) |
 | 2026-12-12 | [Q0.11 - Sum of Two Integers](./Problems/Level-1/Math/Q0.11-sum-of-two-integers) | Level 1 | Math | `Beginner` | c | [View](./Problems/Level-1/Math/Q0.11-sum-of-two-integers) |
 | 2026-12-11 | [Q0.3 - Print Percent Symbols](./Problems/Level-1/Math/Q0.3-print-percent-symbols) | Level 1 | Math | `Beginner` | c, c++, python3 | [View](./Problems/Level-1/Math/Q0.3-print-percent-symbols) |
@@ -56,7 +56,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 - [Q0.2 - Print Newline Escape Sequence](./Problems/Level-1/Math/Q0.2-print-newline-escape-sequence) — `Beginner` (c, c++, java, python3, javascript)
 - [Q0.3 - Print Percent Symbols](./Problems/Level-1/Math/Q0.3-print-percent-symbols) — `Beginner` (c, c++, python3)
-- [Q0.4 - Print Literal Backslash](./Problems/Level-1/Math/Q0.4-print-literal-backslash) — `Beginner` (c, c++, python3, python)
+- [Q0.4 - Print Literal Backslash](./Problems/Level-1/Math/Q0.4-print-literal-backslash) — `Beginner` (c, c++, python3, python, java)
 - [Q0.11 - Sum of Two Integers](./Problems/Level-1/Math/Q0.11-sum-of-two-integers) — `Beginner` (c)
 
 </details>
